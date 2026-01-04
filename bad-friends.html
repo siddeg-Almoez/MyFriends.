@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الصحبة الطالحة</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+
+body{
+    margin:0;
+    font-family:'Cairo',sans-serif;
+    background:linear-gradient(135deg,#140000,#2a0000,#1a1a1a);
+    color:#f0f0f0;
+}
+
+/* ===== الهيدر ===== */
+header{
+    text-align:center;
+    padding:35px 20px;
+    animation:fadeDown 1.2s ease;
+}
+
+header h1{
+    font-size:30px;
+    color:#ff7b7b;
+}
+
+header p{
+    color:#ffcfcf;
+    font-size:18px;
+}
+
+/* ===== القائمة ===== */
+nav{
+    text-align:center;
+    margin-top:10px;
+}
+
+nav a{
+    display:inline-block;
+    margin:8px 12px;
+    padding:10px 22px;
+    text-decoration:none;
+    font-weight:700;
+    color:#e0e0e0;
+    border-radius:20px;
+    background:#3a3a3a;
+    box-shadow:0 0 15px rgba(255,120,120,.35);
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#ff7b7b;
+    color:#111;
+    box-shadow:0 0 25px #ff7b7b;
+}
+
+/* ===== المحتوى ===== */
+section{
+    max-width:900px;
+    margin:50px auto;
+    padding:35px;
+    background:rgba(40,0,0,.85);
+    border-radius:18px;
+    box-shadow:0 0 45px rgba(255,120,120,.35);
+    animation:fadeUp 1.4s ease;
+}
+
+section h2{
+    color:#ff7b7b;
+    border-right:6px solid #ff7b7b;
+    padding-right:12px;
+    margin-bottom:15px;
+}
+
+section p{
+    font-size:19px;
+    line-height:2;
+}
+
+/* ===== زر ===== */
+.back-btn{
+    display:block;
+    width:280px;
+    margin:40px auto 0;
+    padding:15px;
+    text-align:center;
+    background:linear-gradient(135deg,#ff7b7b,#cfcfcf);
+    color:#111;
+    font-size:18px;
+    font-weight:900;
+    border-radius:30px;
+    text-decoration:none;
+    box-shadow:0 0 35px rgba(255,120,120,.9);
+    transition:.3s;
+}
+
+.back-btn:hover{
+    transform:scale(1.06);
+}
+
+/* ===== الفوتر ===== */
+footer{
+    text-align:center;
+    padding:30px;
+    color:#bbb;
+}
+
+footer span{
+    color:#ff7b7b;
+    font-weight:700;
+}
+
+/* ===== أنيميشن ===== */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeDown{
+    from{opacity:0;transform:translateY(-40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>الصحبة الطالحة</h1>
+    <p>طريق الانحراف والضياع</p>
+</header>
+
+<nav>
+    <a href="intro.html">المقدمة</a>
+    <a href="good-friends.html">الصحبة الصالحة</a>
+    <a href="bad-friends.html">الصحبة الطالحة</a>
+</nav>
+
+<section>
+    <h2>خطر الصحبة الطالحة</h2>
+
+    <p>
+        الصحبة الطالحة من أخطر ما يواجه الإنسان،
+        فهي تجرّه إلى المعاصي، وتبعده عن القيم،
+        وتجعله يستهين بالخطأ والانحراف.
+    </p>
+
+    <p>
+        الصديق السيئ لا ينصح بل يبرر الخطأ،
+        ولا يدفع إلى النجاح بل يثبّط العزيمة،
+        ويقود صاحبه إلى الهلاك دون أن يشعر.
+    </p>
+
+    <p>
+        لذلك كان الحذر من اختيار الأصدقاء
+        أمرًا ضروريًا لحماية النفس والدين
+        والمستقبل.
+    </p>
+
+    <a href="good-friends.html" class="back-btn">
+        الرجوع إلى صفحة الصحبة الصالحة
+    </a>
+</section>
+
+<footer>
+    © 2025 — <span>Sadiq Almoez</span>
+</footer>
+
+</body>
+</html>
